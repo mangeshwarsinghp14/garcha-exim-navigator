@@ -1,10 +1,10 @@
 {
- "checkedAt": "2026-11-28T12:38:49.986Z",
+ "checkedAt": "2026-11-28T22:19:23.246Z",
  "year": 2024,
  "products": 66,
- "refreshed": 20,
- "tried": 20,
- "calls": 162,
+ "refreshed": 6,
+ "tried": 6,
+ "calls": 50,
  "fails": 0,
  "errors": []
 }
