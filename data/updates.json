@@ -1,7 +1,46 @@
 {
- "generatedAt": "2026-11-29T08:59:32.919Z",
- "lastChange": "2026-11-24T11:18:03.823Z",
+ "generatedAt": "2026-11-29T21:24:58.931Z",
+ "lastChange": "2026-11-29T21:24:58.931Z",
  "items": [
+  {
+   "id": "dgft_notif:51/2026-27:Amendment in import policy of raw sugar classified under Exim Code 170114 of Chapter 17 of Schedule–1 (Import Policy) of",
+   "src": "dgft_notif",
+   "srcName": "DGFT Notifications",
+   "kind": "Notification",
+   "official": true,
+   "num": "51/2026-27",
+   "title": "Amendment in import policy of raw sugar classified under Exim Code 170114 of Chapter 17 of Schedule–1 (Import Policy) of ITC (HS), 2022- reg.",
+   "desc": "",
+   "date": "2026-11-25",
+   "link": "https://content.dgft.gov.in/Website/dgftprod/fa1ec280-9b46-4147-8346-278db70085c1/Notification%20No.%2051_0001.pdf",
+   "firstSeen": "2026-11-29",
+   "tags": [
+    "Import policy",
+    "Agri & food"
+   ],
+   "important": true,
+   "rules": []
+  },
+  {
+   "id": "dgft_pn:43/2026-27:Extension of timeline for surrender of unutilised TRQ quantity allocated for import of 10 LMT of Raw Sugar – reg.",
+   "src": "dgft_pn",
+   "srcName": "DGFT Public Notices",
+   "kind": "Public Notice",
+   "official": true,
+   "num": "43/2026-27",
+   "title": "Extension of timeline for surrender of unutilised TRQ quantity allocated for import of 10 LMT of Raw Sugar – reg.",
+   "desc": "",
+   "date": "2026-11-25",
+   "link": "https://content.dgft.gov.in/Website/dgftprod/2cadc777-2b3a-4430-9519-f991e4a01b1e/Public%20Notice%20No.%2043_0001.pdf",
+   "firstSeen": "2026-11-29",
+   "tags": [
+    "Import policy",
+    "FTA / Origin",
+    "Agri & food"
+   ],
+   "important": true,
+   "rules": []
+  },
   {
    "id": "dgft_pn:42/2026-27:Allocation of 8606 MTRV of raw cane sugar to USA under TRQ scheme for US fiscal year 2027",
    "src": "dgft_pn",
