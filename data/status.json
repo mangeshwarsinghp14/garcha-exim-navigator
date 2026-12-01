@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-01T04:03:14.813Z",
+ "runAt": "2026-12-01T17:42:47.072Z",
  "sources": [
   {
    "id": "dgft_notif",
@@ -52,11 +52,11 @@
    "url": "https://www.rbi.org.in/pressreleases_rss.xml",
    "ok": true,
    "count": 10,
-   "kept": 2,
+   "kept": 0,
    "error": ""
   }
  ],
  "ok": 2,
  "total": 6,
- "added": 3
+ "added": 0
 }
