@@ -1,7 +1,57 @@
 {
- "generatedAt": "2026-11-30T10:08:41.324Z",
- "lastChange": "2026-11-29T21:24:58.931Z",
+ "generatedAt": "2026-12-01T04:03:14.813Z",
+ "lastChange": "2026-12-01T04:03:14.813Z",
  "items": [
+  {
+   "id": "rbi_notif::Compliance with Hon’ble Supreme Court Order dated April 30, 2025 in the matter of Pragya Prasun and Ors. vs Union of Ind",
+   "src": "rbi_notif",
+   "srcName": "RBI Notifications (trade & forex)",
+   "kind": "RBI Notification",
+   "official": true,
+   "num": "",
+   "title": "Compliance with Hon’ble Supreme Court Order dated April 30, 2025 in the matter of Pragya Prasun and Ors. vs Union of India and Ors. (W.P.(C) 289 of 2024) and Amar Jain vs Union of India and Ors. (W.P.(C) 49 of 2025)",
+   "desc": "RBI/2026-27/317 A.P. (DIR Series) Circular No. 29 November 30, 2026 To All Authorised Persons Madam / Sir, Compliance with Hon&rsquo;ble Supreme Court Order dated April 30, 2025 in the matter of Pragya Prasun and Ors. vs Union of India and Ors. (W.P.(C) 289 of 2024) and Amar Jain vs Union of India a",
+   "date": "2026-11-30",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13770&Mode=0",
+   "firstSeen": "2026-12-01",
+   "tags": [],
+   "important": false,
+   "rules": []
+  },
+  {
+   "id": "rbi_press::Monthly Data on India’s International Trade in Services for the Month of October 2026",
+   "src": "rbi_press",
+   "srcName": "RBI Press Releases (trade & forex)",
+   "kind": "RBI Press Release",
+   "official": true,
+   "num": "",
+   "title": "Monthly Data on India’s International Trade in Services for the Month of October 2026",
+   "desc": "The values of exports and imports of services during October 2026 are presented in the following table. International Trade in Services (US$ million) Month Exports Imports 2025-26 2026-27 2025-26 2026-27 April PR 32,847 (8.6) 36,845 (12.2) 16,912 (0.9) 18,448 (9.1) May PR 32,456 (9.4) 33,196 (2.3) 1",
+   "date": "2026-11-30",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64082",
+   "firstSeen": "2026-12-01",
+   "tags": [],
+   "important": false,
+   "rules": []
+  },
+  {
+   "id": "rbi_press::Lending and Deposit Rates of Scheduled Commercial Banks – November 2026",
+   "src": "rbi_press",
+   "srcName": "RBI Press Releases (trade & forex)",
+   "kind": "RBI Press Release",
+   "official": true,
+   "num": "",
+   "title": "Lending and Deposit Rates of Scheduled Commercial Banks – November 2026",
+   "desc": "Data on lending and deposit rates of scheduled commercial banks (SCBs) (excluding regional rural banks and small finance banks) received during November 2026 are set out in Tables 1 to 9. Highlights: Lending Rates: The weighted average lending rate (WALR) on outstanding rupee loans of SCBs increased",
+   "date": "2026-11-30",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64080",
+   "firstSeen": "2026-12-01",
+   "tags": [
+    "Rupee trade"
+   ],
+   "important": false,
+   "rules": []
+  },
   {
    "id": "dgft_notif:51/2026-27:Amendment in import policy of raw sugar classified under Exim Code 170114 of Chapter 17 of Schedule–1 (Import Policy) of",
    "src": "dgft_notif",
