@@ -1,7 +1,41 @@
 {
- "generatedAt": "2026-12-02T22:58:35.558Z",
- "lastChange": "2026-12-01T04:03:14.813Z",
+ "generatedAt": "2026-12-03T15:59:47.383Z",
+ "lastChange": "2026-12-03T15:59:47.383Z",
  "items": [
+  {
+   "id": "rbi_notif::Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment",
+   "src": "rbi_notif",
+   "srcName": "RBI Notifications (trade & forex)",
+   "kind": "RBI Notification",
+   "official": true,
+   "num": "",
+   "title": "Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment",
+   "desc": "RBI/2026-27/320 A.P. (DIR Series) Circular No. 30 December 03, 2026 To, All Authorised Dealers Madam / Sir, Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) &ndash; Amendment Attention of Authorised Dealers is invited to the Master Direction - Risk Management and Inter-",
+   "date": "2026-12-03",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13773&Mode=0",
+   "firstSeen": "2026-12-03",
+   "tags": [],
+   "important": false,
+   "rules": []
+  },
+  {
+   "id": "rbi_press::Transparency in Cross-border and FX Transactions: Disclosure by ADs",
+   "src": "rbi_press",
+   "srcName": "RBI Press Releases (trade & forex)",
+   "kind": "RBI Press Release",
+   "official": true,
+   "num": "",
+   "title": "Transparency in Cross-border and FX Transactions: Disclosure by ADs",
+   "desc": "The Reserve Bank of India authorises Authorised Dealer Category-I banks (AD I banks) under the Foreign Exchange Management Act, 1999 (FEMA), to facilitate cross-border and foreign exchange transactions including those related to exports, imports, foreign direct investments (FDI), overseas investment",
+   "date": "2026-12-03",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64111",
+   "firstSeen": "2026-12-03",
+   "tags": [
+    "FEMA / payments"
+   ],
+   "important": true,
+   "rules": []
+  },
   {
    "id": "rbi_notif::Compliance with Hon’ble Supreme Court Order dated April 30, 2025 in the matter of Pragya Prasun and Ors. vs Union of Ind",
    "src": "rbi_notif",
