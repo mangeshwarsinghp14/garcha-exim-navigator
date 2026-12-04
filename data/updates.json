@@ -1,7 +1,23 @@
 {
- "generatedAt": "2026-12-04T02:14:38.376Z",
- "lastChange": "2026-12-03T15:59:47.383Z",
+ "generatedAt": "2026-12-04T21:33:48.916Z",
+ "lastChange": "2026-12-04T21:33:48.916Z",
  "items": [
+  {
+   "id": "rbi_notif::Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+   "src": "rbi_notif",
+   "srcName": "RBI Notifications (trade & forex)",
+   "kind": "RBI Notification",
+   "official": true,
+   "num": "",
+   "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+   "desc": "RBI/2026-27/325 A.P. (DIR Series) Circular No. 31 December 04, 2026 To, All Authorised Persons Madam/Sir, Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026 Please refer to paragraph 3 of the Statement on Developmental and Regulatory Policies announced as part of th",
+   "date": "2026-12-04",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13778&Mode=0",
+   "firstSeen": "2026-12-04",
+   "tags": [],
+   "important": false,
+   "rules": []
+  },
   {
    "id": "rbi_notif::Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment",
    "src": "rbi_notif",
