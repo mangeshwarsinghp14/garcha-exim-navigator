@@ -1,7 +1,25 @@
 {
- "generatedAt": "2026-12-06T21:26:00.128Z",
- "lastChange": "2026-12-05T21:24:18.706Z",
+ "generatedAt": "2026-12-07T10:08:19.940Z",
+ "lastChange": "2026-12-07T10:08:19.940Z",
  "items": [
+  {
+   "id": "rbi_press::RBI releases data on ECB / FCCB / RDB for October 2026",
+   "src": "rbi_press",
+   "srcName": "RBI Press Releases (trade & forex)",
+   "kind": "RBI Press Release",
+   "official": true,
+   "num": "",
+   "title": "RBI releases data on ECB / FCCB / RDB for October 2026",
+   "desc": "The Reserve Bank of India has today released the data on External Commercial Borrowings (ECB), Foreign Currency Convertible Bonds (FCCB) and Rupee Denominated Bonds (RDB) through General Permission and Special Permission for the month of October 2026. Ajit Prasad Deputy General Manager (Communicatio",
+   "date": "2026-12-07",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64139",
+   "firstSeen": "2026-12-07",
+   "tags": [
+    "Rupee trade"
+   ],
+   "important": false,
+   "rules": []
+  },
   {
    "id": "rbi_notif::Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
    "src": "rbi_notif",
