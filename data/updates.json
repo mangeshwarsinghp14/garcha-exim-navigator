@@ -1,7 +1,25 @@
 {
- "generatedAt": "2026-12-08T03:06:07.491Z",
- "lastChange": "2026-12-07T10:08:19.940Z",
+ "generatedAt": "2026-12-08T12:01:45.843Z",
+ "lastChange": "2026-12-08T12:01:45.843Z",
  "items": [
+  {
+   "id": "rbi_notif::Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
+   "src": "rbi_notif",
+   "srcName": "RBI Notifications (trade & forex)",
+   "kind": "RBI Notification",
+   "official": true,
+   "num": "",
+   "title": "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
+   "desc": "RESERVE BANK OF INDIA (Financial Markets Regulation Department) (CENTRAL OFFICE) NOTIFICATION MUMBAI, the 04th December, 2026 Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026 No. FEMA.396(5)/2026-RB. &mdash; In exercise of the powers conferred by clause (a) of sub-s",
+   "date": "2026-12-08",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0",
+   "firstSeen": "2026-12-08",
+   "tags": [
+    "FEMA / payments"
+   ],
+   "important": true,
+   "rules": []
+  },
   {
    "id": "rbi_press::RBI releases data on ECB / FCCB / RDB for October 2026",
    "src": "rbi_press",
