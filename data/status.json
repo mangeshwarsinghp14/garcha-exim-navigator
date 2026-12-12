@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-12T06:41:23.633Z",
+ "runAt": "2026-12-12T15:47:45.825Z",
  "sources": [
   {
    "id": "dgft_notif",
@@ -43,7 +43,7 @@
    "url": "https://www.rbi.org.in/notifications_rss.xml",
    "ok": true,
    "count": 10,
-   "kept": 1,
+   "kept": 2,
    "error": ""
   },
   {
