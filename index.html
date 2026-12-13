@@ -136,7 +136,7 @@ footer{font-size:12px;color:var(--mut);padding:0 18px 30px;max-width:1400px;marg
 </style>
 </head>
 <body>
-<header><div class="brand">GARCHA <span>EXIM</span> Navigator <span style="font-size:11px;color:var(--mut)">v10</span><small>Plan exports &amp; imports · who buys &amp; sells · daily rulings &amp; leads</small></div><button id="backbtn" class="btn sm ghost" hidden>← Back</button><select id="navsel" aria-label="Go to section"></select><button id="installbtn" class="btn sm" hidden>📲 Install app</button><button id="termsbtn" class="btn sm ghost" title="Show meanings of trade terms on hover/tap">💡 Meanings: On</button><div id="sync"></div></header>
+<header><div class="brand">GARCHA <span>EXIM</span> Navigator <span style="font-size:11px;color:var(--mut)">v11</span><small>Plan exports &amp; imports · who buys &amp; sells · daily rulings &amp; leads</small></div><button id="backbtn" class="btn sm ghost" hidden>← Back</button><select id="navsel" aria-label="Go to section"></select><button id="installbtn" class="btn sm" hidden>📲 Install app</button><button id="termsbtn" class="btn sm ghost" title="Show meanings of trade terms on hover/tap">💡 Meanings: On</button><div id="sync"></div></header>
 <div class="wrapm"><nav id="nav" aria-label="Sections"></nav><main id="main"></main></div><button id="totop" class="btn" hidden aria-label="Back to top">↑ Top</button>
 <footer>Built-in rules confirmed up to 15 Nov 2026; new DGFT &amp; RBI rulings are collected daily on the “Latest Rulings” page. Always open the official notification before acting. General guidance, not legal, tax or financial advice. © Mangeshwar Garcha</footer>
 <script>/* ===== GARCHA EXIM NAVIGATOR — KNOWLEDGE BASE (verified Nov 2026) ===== */
@@ -1086,7 +1086,7 @@ function calendar(){
   let g1=new Date(y,t.getMonth(),11);if(t>g1)g1=addMonths(g1,1);push(g1,"GSTR-1 (monthly filers) – report exports/sales","tax","#roadmap");
   let g3=new Date(y,t.getMonth(),20);if(t>g3)g3=addMonths(g3,1);push(g3,"GSTR-3B (monthly filers) – pay tax / claim import IGST","tax","#roadmap");
   // RoDTEP scheme end
-  const rod=parseD(RULES.rodtepEnd);if(rod&&t<=rod&&S.profile.mode!=="import")push(rod,"RoDTEP scheme valid up to "+showD(rod)+" – watch the Updates page for extension","scheme","#updates");
+  const rod=parseD(RULES.rodtepEnd);if(rod&&S.profile.mode!=="import")push(rod,t<=rod?"RoDTEP scheme valid up to "+showD(rod)+" – watch the Updates page for extension":"RoDTEP end date "+showD(rod)+" has passed – check DGFT for an extension before counting RoDTEP in your price","scheme","#updates");
   // shipments
   S.ships.forEach(s=>{const sd=parseD(s.shipDate);if(!sd)return;
     if(s.type==="export"){
@@ -1247,7 +1247,7 @@ V.dashboard=function(){
   const open=S.ships.filter(s=>(s.stage|0)<STAGES[s.type].length-1);
   const totE=S.ships.filter(s=>s.type==="export").reduce((a,s)=>a+num(s.inr),0), totI=S.ships.filter(s=>s.type==="import").reduce((a,s)=>a+num(s.inr),0);
   const tasks=S.tasks.filter(t=>!t.done).sort((a,b)=>a.pri-b.pri).slice(0,5);
-  return '<div class="hero"><div><h2>'+(p.name?"Namaste, "+esc(p.name):"Welcome to your EXIM command centre")+'</h2><p>'+(p.product?"Product: <b>"+esc(p.product)+"</b>"+(p.hs?" · HS "+esc(p.hs):""):"Set your product below so the app can guide you.")+(p.markets?" · Target: "+esc(p.markets):"")+'</p></div></div>'+
+  return rodtepBanner()+staleBanner()+'<div class="hero"><div><h2>'+(p.name?"Namaste, "+esc(p.name):"Welcome to your EXIM command centre")+'</h2><p>'+(p.product?"Product: <b>"+esc(p.product)+"</b>"+(p.hs?" · HS "+esc(p.hs):""):"Set your product below so the app can guide you.")+(p.markets?" · Target: "+esc(p.markets):"")+'</p></div></div>'+
   '<div class="card cta"><h3>🧭 What do you want to do?</h3><p class="small muted">Type it in one line — the Trade Planner builds a full flowchart with permissions, whom to meet, documents and money.</p><form id="dashplan" class="row gap wrap"><input id="dashq" placeholder="e.g. export basmati rice to UK  /  import LED lights from China" style="flex:1;min-width:240px"><button class="btn">Build my plan</button></form></div>'+
   (()=>{if(!UPD.items.length)return '<div class="card"><h3>📰 Latest rulings</h3><p class="muted small">'+(UPD.loading?"Checking DGFT & RBI…":"Connect to the internet to load today’s DGFT & RBI updates.")+'</p><a class="btn ghost" href="#updates">Open updates →</a></div>';
     const L=UPD.items.filter(i=>i.important).slice(0,5);
@@ -1772,7 +1772,7 @@ function buildPlan(p){
 
   /* I. Benefits */
   if(ex) add("I · Claim benefits & stay compliant",[
-    !svc?node("i1","RoDTEP"+(num(p.dbk)>0?" & drawback":""),"After EGM: create RoDTEP claim → e-scrip on ICEGATE (use for import duty or sell). Scheme valid to 31 Dec 2026 — check rate in Appendix 4R."+(num(p.dbk)>0?" Drawback is credited to bank automatically.":""),{appr:{n:"RoDTEP e-scrip",by:"Customs (ICEGATE)",link:LINKS.icegate},fin:f.incent?"≈ "+inr(f.incent):"Enter your RoDTEP % to estimate"}):null,
+    !svc?node("i1","RoDTEP"+(num(p.dbk)>0?" & drawback":""),"After EGM: create RoDTEP claim → e-scrip on ICEGATE (use for import duty or sell). Scheme valid to "+(parseD(RULES.rodtepEnd)?showD(parseD(RULES.rodtepEnd)):"the date DGFT notifies")+(parseD(RULES.rodtepEnd)&&today()>parseD(RULES.rodtepEnd)?" (date passed — check DGFT for an extension)":"")+" — check rate in Appendix 4R."+(num(p.dbk)>0?" Drawback is credited to bank automatically.":""),{appr:{n:"RoDTEP e-scrip",by:"Customs (ICEGATE)",link:LINKS.icegate},fin:f.incent?"≈ "+inr(f.incent):"Enter your RoDTEP % to estimate"}):null,
     node("i2","GST returns / refunds","Show exports in GSTR-1 (6A) & 3B; under LUT claim refund of accumulated ITC (RFD-01).",{meet:"Your CA"}),
     node("i3","Explore EPM support","Niryat Protsahan (interest subvention, factoring, collateral support) and Niryat Disha (market access, TRACE certification reimbursement up to ₹50 lakh for MSMEs, logistics).",{appr:{n:"EPM schemes",by:"DGFT",link:LINKS.dgft},meet:epc[0]})
   ]);
@@ -2055,17 +2055,39 @@ function updRow(i){
    ((i.rules&&i.rules.length)?'<p class="small warn">⚠ May affect: '+i.rules.map(r=>esc((RULES.ruleNames||{})[r]||r)).join(", ")+' — app rules last confirmed '+esc(ASOF)+'.</p>':'')+
    (!rd?'<button class="link small" data-updread="'+esc(i.id)+'">Mark as read</button>':'')+'</div>';
 }
+/* v11: how fresh each official source is, so a failing source never looks current */
+const STALE_DAYS=3;
+function srcFresh(){
+  const st=UPD.status;if(!st||!Array.isArray(st.sources))return[];
+  return st.sources.map(x=>{
+    let last=x.ok?(st.runAt||""):(x.lastOk||""),how=last?"read":"";
+    if(!last){const its=UPD.items.filter(i=>i.src===x.id&&i.firstSeen).map(i=>i.firstSeen).sort();if(its.length){last=its[its.length-1];how="item"}}
+    const d=last?new Date(last.length<=10?last+"T00:00:00":last):null;
+    const days=d&&!isNaN(d)?Math.max(0,Math.floor((Date.now()-d.getTime())/864e5)):null;
+    return {id:x.id,name:x.name,url:x.url,ok:!!x.ok,last:d&&!isNaN(d)?d:null,how,days,dgft:/^dgft/i.test(x.id||"")};
+  });
+}
+function staleDgft(){return srcFresh().filter(f=>f.dgft&&!f.ok&&(f.days===null||f.days>STALE_DAYS))}
+function freshNote(f){return f.last?(f.how==="read"?"last read successfully on "+showD(f.last):"no successful read on record; newest item collected on "+showD(f.last)):"never read successfully"}
+function staleBanner(){
+  const sd=staleDgft();if(!sd.length)return"";
+  return '<div class="card" style="border:2px solid #c0392b"><h3 class="warn">⚠ DGFT updates may be out of date</h3><p class="small">The daily robot could not read '+sd.length+' DGFT source'+(sd.length>1?"s":"")+' on its last run. Until it can, new DGFT notices will not appear here. Check the official pages yourself:</p><ul class="small">'+sd.map(f=>'<li><a href="'+esc(f.url)+'" target="_blank" rel="noopener">'+esc(f.name)+'</a> — '+esc(freshNote(f))+'</li>').join("")+'</ul></div>';
+}
+function rodtepBanner(){
+  const rod=parseD(RULES.rodtepEnd);if(!rod||S.profile.mode==="import"||today()<=rod)return"";
+  return '<div class="card" style="border:2px solid #c0392b"><h3 class="warn">⚠ RoDTEP end date has passed</h3><p class="small">The app\'s rules sheet says RoDTEP runs to <b>'+showD(rod)+'</b>. Check DGFT for an extension notification before you count RoDTEP in an export price. Once DGFT extends it, change <b>rodtepEnd</b> in data/rules.json and this warning goes away.</p><a class="btn sm" href="#updates">Open updates</a></div>';
+}
 V.updates=function(){
   if(!UPD.loaded&&!UPD.loading&&!UPD.err)setTimeout(()=>loadUpdates(true),0);
   const tags=[...new Set(UPD.items.flatMap(i=>i.tags||[]))].sort();
   const srcs=[...new Set(UPD.items.map(i=>i.srcName))];
   let L=UPD.items.filter(i=>(updF.only==="all"||(updF.only==="imp"&&i.important)||(updF.only==="new"&&!readSet.has(i.id)))&&(!updF.tag||(i.tags||[]).includes(updF.tag))&&(!updF.src||i.srcName===updF.src)&&(!updF.q||(i.title+" "+(i.num||"")+" "+(i.tags||[]).join(" ")).toLowerCase().includes(updF.q.toLowerCase())));
   const st=UPD.status;
-  let h='<div class="card"><div class="row sb wrap gap"><h2>📰 Latest rulings & updates</h2><div class="row gap wrap"><button class="btn sm" id="updnow" '+(UPD.loading?"disabled":"")+'>'+(UPD.loading?"Checking…":"Check now")+'</button><button class="btn sm ghost" id="updallread">Mark all read</button></div></div>'+
+  let h=staleBanner()+'<div class="card"><div class="row sb wrap gap"><h2>📰 Latest rulings & updates</h2><div class="row gap wrap"><button class="btn sm" id="updnow" '+(UPD.loading?"disabled":"")+'>'+(UPD.loading?"Checking…":"Check now")+'</button><button class="btn sm ghost" id="updallread">Mark all read</button></div></div>'+
    '<p class="small muted">Collected automatically every day from <b>official sources only</b> — DGFT notifications, public notices, trade notices and circulars, and RBI notifications and press releases on trade and forex. No AI is used: items are matched to topics by keywords. Open each item to read the official text.</p>'+
    '<p class="small">Last collected: <b>'+fmtDT(UPD.generatedAt)+'</b>'+(st?' · sources working: <b>'+st.ok+'/'+st.total+'</b>':'')+' · app rules sheet confirmed: <b>'+esc(ASOF)+'</b></p>'+
    (UPD.err?'<p class="warn">'+esc(UPD.err)+'</p>':'')+
-   (st&&st.ok<st.total?'<p class="small warn">Not reached on the last run: '+st.sources.filter(s=>!s.ok).map(s=>esc(s.name)).join(", ")+' — the official site may have changed or been down.</p>':'')+
+   (st&&st.ok<st.total?'<p class="small warn">Not reached on the last run: '+srcFresh().filter(f=>!f.ok).map(f=>'<a href="'+esc(f.url)+'" target="_blank" rel="noopener">'+esc(f.name)+'</a> ('+esc(freshNote(f))+')').join(", ")+'. The official site blocked or failed the robot\'s request, so open these pages directly for anything newer.</p>':'')+
    '<div class="row gap wrap mt"><div class="seg">'+[["all","All"],["imp","Important"],["new","Unread"]].map(x=>'<button data-updonly="'+x[0]+'" class="'+(updF.only===x[0]?"on":"")+'">'+x[1]+'</button>').join("")+'</div>'+
    '<select id="updsrc"><option value="">All sources</option>'+srcs.map(s=>'<option'+(updF.src===s?" selected":"")+'>'+esc(s)+'</option>').join("")+'</select>'+
    '<select id="updtag"><option value="">All topics</option>'+tags.map(t=>'<option'+(updF.tag===t?" selected":"")+'>'+esc(t)+'</option>').join("")+'</select>'+

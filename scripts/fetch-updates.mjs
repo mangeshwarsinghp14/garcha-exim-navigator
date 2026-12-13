@@ -21,14 +21,14 @@ const decode = s => String(s || "")
 
 // Uses curl (pre-installed on GitHub runners); DGFT rejects Node's built-in fetch client.
 const run = promisify(execFile);
-async function get(url, tries = 2) {
+async function get(url, tries = 3) {
   let last;
   for (let i = 0; i < tries; i++) {
     try {
       const { stdout } = await run("curl", ["-sS", "-L", "--max-time", "40", "--fail", "-A", UA, "-H", "Accept: text/html,application/xml,text/xml,*/*", url], { maxBuffer: 20 * 1024 * 1024 });
       if (!stdout || stdout.length < 200) throw new Error("empty response");
       return stdout;
-    } catch (e) { last = new Error(String(e.stderr || e.message || e).trim().split("\n").pop()); await new Promise(res => setTimeout(res, 3000)); }
+    } catch (e) { last = new Error(String(e.stderr || e.message || e).trim().split("\n").pop()); if (i < tries - 1) await new Promise(res => setTimeout(res, 5000 * (i + 1))); }
   }
   throw last;
 }
@@ -79,6 +79,9 @@ async function main() {
   const today = new Date().toISOString().slice(0, 10);
   const known = new Map(prev.items.map(i => [i.id, i]));
   const status = { runAt: new Date().toISOString(), sources: [] };
+  // Keep the last successful read per source, so the app can say how old the data is when a source fails.
+  const prevStatus = await readJSON("status.json", { sources: [] });
+  const prevOk = new Map((prevStatus.sources || []).map(x => [x.id, x.ok ? prevStatus.runAt : (x.lastOk || "")]));
   let added = 0;
 
   for (const s of sources) {
@@ -98,7 +101,8 @@ async function main() {
         added++;
       }
       st.ok = true;
-    } catch (e) { st.error = String(e && e.message || e).slice(0, 200); }
+      st.lastOk = status.runAt;
+    } catch (e) { st.error = String(e && e.message || e).slice(0, 200); st.lastOk = prevOk.get(s.id) || ""; }
     status.sources.push(st);
   }
 
@@ -109,7 +113,7 @@ async function main() {
   await fs.writeFile(path.join(DATA, "updates.json"), JSON.stringify(out, null, 1));
   await fs.writeFile(path.join(DATA, "status.json"), JSON.stringify(status, null, 1));
   console.log(`Sources ok ${okCount}/${sources.length}, new items ${added}, total ${items.length}`);
-  for (const s of status.sources) console.log(` - ${s.ok ? "OK " : "ERR"} ${s.name}: ${s.kept}/${s.count} ${s.error}`);
+  for (const s of status.sources) console.log(` - ${s.ok ? "OK " : "ERR"} ${s.name}: ${s.kept}/${s.count} ${s.error}${!s.ok && s.lastOk ? " (last OK " + s.lastOk.slice(0, 10) + ")" : ""}`);
   if (!okCount) process.exitCode = 1;
 }
 
