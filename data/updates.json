@@ -1,7 +1,46 @@
 {
- "generatedAt": "2026-12-14T15:58:46.263Z",
- "lastChange": "2026-12-08T12:01:45.843Z",
+ "generatedAt": "2026-12-15T10:56:16.367Z",
+ "lastChange": "2026-12-15T10:56:16.367Z",
  "items": [
+  {
+   "id": "dgft_notif:54/2026-27:Amendment in import policy condition for raw sugar under Exim Code 170114 of Chapter 17 of Schedule-I (Import Policy) of",
+   "src": "dgft_notif",
+   "srcName": "DGFT Notifications",
+   "kind": "Notification",
+   "official": true,
+   "num": "54/2026-27",
+   "title": "Amendment in import policy condition for raw sugar under Exim Code 170114 of Chapter 17 of Schedule-I (Import Policy) of ITC (HS), 2022 – reg.",
+   "desc": "",
+   "date": "2026-12-12",
+   "link": "https://content.dgft.gov.in/Website/dgftprod/f134410a-4c01-4324-aace-fc0503d1b733/Notification%20No-54%20(1).pdf",
+   "firstSeen": "2026-12-15",
+   "tags": [
+    "Import policy",
+    "Agri & food"
+   ],
+   "important": true,
+   "rules": []
+  },
+  {
+   "id": "dgft_pn:44/2026-27:Procedure for obtaining Registration Certificate for duty-free import of raw sugar (Exim Code 170114) under the monitori",
+   "src": "dgft_pn",
+   "srcName": "DGFT Public Notices",
+   "kind": "Public Notice",
+   "official": true,
+   "num": "44/2026-27",
+   "title": "Procedure for obtaining Registration Certificate for duty-free import of raw sugar (Exim Code 170114) under the monitoring-based mechanism up to 31.07.2027 – reg.",
+   "desc": "",
+   "date": "2026-12-12",
+   "link": "https://content.dgft.gov.in/Website/dgftprod/a648e4de-2f0c-4465-b1d7-28d503665321/Public%20Notice%20No-44%20(2).pdf",
+   "firstSeen": "2026-12-15",
+   "tags": [
+    "Import policy",
+    "Duty / Drawback",
+    "Agri & food"
+   ],
+   "important": true,
+   "rules": []
+  },
   {
    "id": "rbi_notif::Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
    "src": "rbi_notif",
