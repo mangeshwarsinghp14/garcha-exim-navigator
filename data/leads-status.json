@@ -1,11 +1,11 @@
 {
- "runAt": "2026-12-16T06:44:18.928Z",
+ "runAt": "2026-12-16T12:40:42.825Z",
  "sources": [
   {
    "id": "wb",
    "name": "World Bank tenders",
    "ok": true,
-   "count": 197,
+   "count": 193,
    "error": ""
   },
   {
@@ -19,11 +19,11 @@
    "id": "news",
    "name": "Buyer & sourcing news",
    "ok": true,
-   "count": 20,
+   "count": 21,
    "error": ""
   }
  ],
  "ok": 3,
  "total": 3,
- "added": 26
+ "added": 23
 }
