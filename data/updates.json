@@ -1,7 +1,26 @@
 {
- "generatedAt": "2026-12-21T07:33:03.191Z",
- "lastChange": "2026-12-15T10:56:16.367Z",
+ "generatedAt": "2026-12-21T21:47:20.488Z",
+ "lastChange": "2026-12-21T21:47:20.488Z",
  "items": [
+  {
+   "id": "dgft_circ:03/2026-27:Procedure for implementation of Import Management System for import of restricted IT Hardware (viz. Laptops, Tablets, Al",
+   "src": "dgft_circ",
+   "srcName": "DGFT Circulars",
+   "kind": "Circular",
+   "official": true,
+   "num": "03/2026-27",
+   "title": "Procedure for implementation of Import Management System for import of restricted IT Hardware (viz. Laptops, Tablets, All-in-one Personal Computers, Ultra small form factor computers and Servers under HSN 8471) for the Calendar Year 2027 - reg.",
+   "desc": "",
+   "date": "2026-12-21",
+   "link": "https://content.dgft.gov.in/Website/dgftprod/c3f51fab-92d3-4936-bded-251787ab6f80/Policy%20circular%20no.%2003%20dated%2021.12.2026.pdf",
+   "firstSeen": "2026-12-21",
+   "tags": [
+    "Export policy",
+    "Import policy"
+   ],
+   "important": true,
+   "rules": []
+  },
   {
    "id": "dgft_notif:54/2026-27:Amendment in import policy condition for raw sugar under Exim Code 170114 of Chapter 17 of Schedule-I (Import Policy) of",
    "src": "dgft_notif",
