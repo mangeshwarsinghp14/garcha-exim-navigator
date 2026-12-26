@@ -1,18 +1,18 @@
 {
- "date": "Fri, 25 Dec 2026 00:02:31 +0000",
- "fetchedAt": "2026-12-25T20:51:52.705Z",
+ "date": "Sat, 26 Dec 2026 00:02:31 +0000",
+ "fetchedAt": "2026-12-26T01:45:18.067Z",
  "source": "ExchangeRate-API (open.er-api.com), market mid-rate — your bank's rate will differ a little",
  "inrPer": {
-  "USD": 92.9547,
-  "EUR": 99.4943,
-  "GBP": 118.8171,
-  "AED": 25.311,
-  "SAR": 24.7879,
-  "JPY": 0.574,
-  "CNY": 13.8973,
-  "AUD": 60.5782,
-  "CAD": 64.777,
-  "SGD": 71.5522,
-  "CHF": 107.6855
+  "USD": 92.9465,
+  "EUR": 99.451,
+  "GBP": 118.8679,
+  "AED": 25.3088,
+  "SAR": 24.7857,
+  "JPY": 0.5741,
+  "CNY": 13.8963,
+  "AUD": 60.6068,
+  "CAD": 64.7773,
+  "SGD": 71.5596,
+  "CHF": 107.6205
  }
 }
