@@ -1,7 +1,27 @@
 {
- "generatedAt": "2026-12-28T08:29:55.994Z",
- "lastChange": "2026-12-21T21:47:20.488Z",
+ "generatedAt": "2026-12-28T23:28:57.789Z",
+ "lastChange": "2026-12-28T23:28:57.789Z",
  "items": [
+  {
+   "id": "dgft_tn:38/2026-27:Amendments Guidelines for Facilitating Logistics Interventions for Freight and Transport (LIFT) under Export Promotion M",
+   "src": "dgft_tn",
+   "srcName": "DGFT Trade Notices",
+   "kind": "Trade Notice",
+   "official": true,
+   "num": "38/2026-27",
+   "title": "Amendments Guidelines for Facilitating Logistics Interventions for Freight and Transport (LIFT) under Export Promotion Mission (EPM) — Niryat Disha – regarding",
+   "desc": "",
+   "date": "2026-12-28",
+   "link": "https://content.dgft.gov.in/Website/dgftprod/7323bf8b-7cd1-4ca4-8132-b44a27f0b65d/Lift%20Trade%20Notices.pdf",
+   "firstSeen": "2026-12-28",
+   "tags": [
+    "Export Promotion Mission"
+   ],
+   "important": true,
+   "rules": [
+    "epm"
+   ]
+  },
   {
    "id": "dgft_circ:03/2026-27:Procedure for implementation of Import Management System for import of restricted IT Hardware (viz. Laptops, Tablets, Al",
    "src": "dgft_circ",
