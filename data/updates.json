@@ -1,7 +1,26 @@
 {
- "generatedAt": "2026-12-29T08:36:41.426Z",
- "lastChange": "2026-12-28T23:28:57.789Z",
+ "generatedAt": "2026-12-29T20:54:43.497Z",
+ "lastChange": "2026-12-29T20:54:43.497Z",
  "items": [
+  {
+   "id": "rbi_notif::Customer Service by Authorised Persons – Cross-border Transactions",
+   "src": "rbi_notif",
+   "srcName": "RBI Notifications (trade & forex)",
+   "kind": "RBI Notification",
+   "official": true,
+   "num": "",
+   "title": "Customer Service by Authorised Persons – Cross-border Transactions",
+   "desc": "RBI/2026-27/350 A.P. (DIR Series) Circular No. 32 December 29, 2026 To All Authorised Persons Madam / Sir, Customer Service by Authorised Persons &ndash; Cross-border Transactions Attention of Authorised Persons (APs) is invited to Regulation 19 of Foreign Exchange Management (Export and Import of G",
+   "date": "2026-12-29",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13809&Mode=0",
+   "firstSeen": "2026-12-29",
+   "tags": [
+    "FEMA / payments",
+    "Import policy"
+   ],
+   "important": true,
+   "rules": []
+  },
   {
    "id": "dgft_tn:38/2026-27:Amendments Guidelines for Facilitating Logistics Interventions for Freight and Transport (LIFT) under Export Promotion M",
    "src": "dgft_tn",

@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-29T08:37:07.554Z",
+ "runAt": "2026-12-29T20:55:09.373Z",
  "sources": [
   {
    "id": "wb",
@@ -19,7 +19,7 @@
    "id": "news",
    "name": "Buyer & sourcing news",
    "ok": true,
-   "count": 16,
+   "count": 14,
    "error": ""
   }
  ],
