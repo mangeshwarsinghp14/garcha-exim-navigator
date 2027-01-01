@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-31T20:38:36.144Z",
+ "runAt": "2027-01-01T08:40:31.726Z",
  "sources": [
   {
    "id": "dgft_notif",
@@ -41,22 +41,22 @@
    "id": "rbi_notif",
    "name": "RBI Notifications (trade & forex)",
    "url": "https://www.rbi.org.in/notifications_rss.xml",
-   "ok": true,
-   "count": 10,
-   "kept": 1,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "kept": 0,
+   "error": "curl: (22) The requested URL returned error: 404"
   },
   {
    "id": "rbi_press",
    "name": "RBI Press Releases (trade & forex)",
    "url": "https://www.rbi.org.in/pressreleases_rss.xml",
-   "ok": true,
-   "count": 10,
+   "ok": false,
+   "count": 0,
    "kept": 0,
-   "error": ""
+   "error": "curl: (22) The requested URL returned error: 404"
   }
  ],
- "ok": 2,
+ "ok": 0,
  "total": 6,
  "added": 0
 }
