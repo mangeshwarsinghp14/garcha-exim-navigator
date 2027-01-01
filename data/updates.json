@@ -1,7 +1,25 @@
 {
- "generatedAt": "2027-01-01T08:40:31.726Z",
- "lastChange": "2026-12-29T20:54:43.497Z",
+ "generatedAt": "2027-01-01T20:58:08.187Z",
+ "lastChange": "2027-01-01T20:58:08.187Z",
  "items": [
+  {
+   "id": "dgft_notif:55/2026-27:Amendment for extension of validity of minimum export price(MEP) on export of natural Honey – regarding.",
+   "src": "dgft_notif",
+   "srcName": "DGFT Notifications",
+   "kind": "Notification",
+   "official": true,
+   "num": "55/2026-27",
+   "title": "Amendment for extension of validity of minimum export price(MEP) on export of natural Honey – regarding.",
+   "desc": "",
+   "date": "2026-12-31",
+   "link": "https://content.dgft.gov.in/Website/dgftprod/c29e9e4f-e2f6-4174-a97d-cdc615f7c9c4/Notification%20No.%2055,%20MEP%20on%20Honey%202.pdf",
+   "firstSeen": "2027-01-01",
+   "tags": [
+    "Export policy"
+   ],
+   "important": true,
+   "rules": []
+  },
   {
    "id": "rbi_notif::Customer Service by Authorised Persons – Cross-border Transactions",
    "src": "rbi_notif",

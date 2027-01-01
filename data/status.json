@@ -1,41 +1,41 @@
 {
- "runAt": "2027-01-01T08:40:31.726Z",
+ "runAt": "2027-01-01T20:58:08.187Z",
  "sources": [
   {
    "id": "dgft_notif",
    "name": "DGFT Notifications",
    "url": "https://www.dgft.gov.in/CP/?opt=notification",
-   "ok": false,
-   "count": 0,
-   "kept": 0,
-   "error": "curl: (22) The requested URL returned error: 403"
+   "ok": true,
+   "count": 227,
+   "kept": 60,
+   "error": ""
   },
   {
    "id": "dgft_pn",
    "name": "DGFT Public Notices",
    "url": "https://www.dgft.gov.in/CP/?opt=public-notice",
-   "ok": false,
-   "count": 0,
-   "kept": 0,
-   "error": "curl: (22) The requested URL returned error: 403"
+   "ok": true,
+   "count": 178,
+   "kept": 60,
+   "error": ""
   },
   {
    "id": "dgft_tn",
    "name": "DGFT Trade Notices",
    "url": "https://www.dgft.gov.in/CP/?opt=trade-notice",
-   "ok": false,
-   "count": 0,
-   "kept": 0,
-   "error": "curl: (22) The requested URL returned error: 403"
+   "ok": true,
+   "count": 111,
+   "kept": 60,
+   "error": ""
   },
   {
    "id": "dgft_circ",
    "name": "DGFT Circulars",
    "url": "https://www.dgft.gov.in/CP/?opt=circular",
-   "ok": false,
-   "count": 0,
-   "kept": 0,
-   "error": "curl: (22) The requested URL returned error: 403"
+   "ok": true,
+   "count": 28,
+   "kept": 28,
+   "error": ""
   },
   {
    "id": "rbi_notif",
@@ -44,7 +44,7 @@
    "ok": false,
    "count": 0,
    "kept": 0,
-   "error": "curl: (22) The requested URL returned error: 404"
+   "error": "no RSS items"
   },
   {
    "id": "rbi_press",
@@ -53,10 +53,10 @@
    "ok": false,
    "count": 0,
    "kept": 0,
-   "error": "curl: (22) The requested URL returned error: 404"
+   "error": "no RSS items"
   }
  ],
- "ok": 0,
+ "ok": 4,
  "total": 6,
- "added": 0
+ "added": 1
 }
