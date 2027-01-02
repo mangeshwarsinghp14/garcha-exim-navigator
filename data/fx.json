@@ -1,18 +1,18 @@
 {
- "date": "Fri, 01 Jan 2027 00:02:31 +0000",
- "fetchedAt": "2027-01-01T22:07:00.078Z",
+ "date": "Sat, 02 Jan 2027 00:02:31 +0000",
+ "fetchedAt": "2027-01-02T10:54:35.453Z",
  "source": "ExchangeRate-API (open.er-api.com), market mid-rate — your bank's rate will differ a little",
  "inrPer": {
-  "USD": 93.6271,
-  "EUR": 98.9836,
-  "GBP": 118.8573,
-  "AED": 25.4941,
-  "SAR": 24.9672,
+  "USD": 93.6717,
+  "EUR": 98.9302,
+  "GBP": 118.8628,
+  "AED": 25.5063,
+  "SAR": 24.9791,
   "JPY": 0.5753,
   "CNY": 14.0238,
-  "AUD": 60.6653,
-  "CAD": 64.8317,
-  "SGD": 71.8429,
-  "CHF": 107.3135
+  "AUD": 60.6926,
+  "CAD": 64.8373,
+  "SGD": 71.871,
+  "CHF": 107.2802
  }
 }
